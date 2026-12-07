@@ -56,7 +56,7 @@ h1 span, .section-heading h2 span, .about-copy h2 span { color: var(--blue); }
 .trust-points li span { display: grid; place-items: center; width: 17px; height: 17px; border-radius: 50%; background: #e4f5ff; color: var(--blue-dark); font-weight: 800; }
 .hero-visual { min-height: 440px; position: relative; isolation: isolate; }
 .visual-shape { position: absolute; z-index: -1; top: 2%; right: 0; width: 80%; height: 90%; border-radius: 49% 42% 16% 48%; background: #dff2ff; transform: rotate(-5deg); }
-.hero-photo { position: absolute; inset: 5% 4% 9% 7%; border-radius: 48% 40% 13% 42%; background: linear-gradient(0deg, rgba(14,51,80,.12), transparent 48%), url("https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1100&q=85") center / cover; box-shadow: 0 26px 56px rgba(31,83,123,.14); }
+.hero-photo { position: absolute; inset: 5% 4% 9% 7%; border-radius: 48% 40% 13% 42%; background: linear-gradient(0deg, rgba(14,51,80,.12), transparent 48%), url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1100&q=85") center / cover; box-shadow: 0 26px 56px rgba(31,83,123,.14); }
 .floating-card { position: absolute; left: -1%; bottom: 11%; display: flex; align-items: center; gap: 13px; padding: 14px 19px 14px 14px; border: 1px solid rgba(228,238,247,.9); border-radius: 12px; background: white; box-shadow: 0 12px 32px rgba(29,67,98,.13); }
 .floating-icon { width: 39px; height: 39px; display: grid; place-items: center; border-radius: 10px; background: #e9f6ff; color: var(--blue); font-size: 25px; }
 .floating-card strong, .floating-card small { display: block; }
@@ -100,7 +100,7 @@ h1 span, .section-heading h2 span, .about-copy h2 span { color: var(--blue); }
 
 .about { background: var(--pale); }
 .about-grid { display: grid; grid-template-columns: .94fr 1.06fr; gap: 95px; align-items: center; }
-.about-visual { min-height: 400px; position: relative; border-radius: 18px 18px 80px 18px; background: url("https://images.unsplash.com/photo-1632823471565-1ecdf5c6e5a8?auto=format&fit=crop&w=1100&q=85") center / cover; box-shadow: 18px 18px 0 #d9efff; }
+.about-visual { min-height: 400px; position: relative; border-radius: 18px 18px 80px 18px; background: url("https://www.chengchuan.com.sg/image/catalog/slicing/gallery/BODY%20KIT%20INSTALLATION/IMG_20200930_121907.jpg") center / cover; box-shadow: 18px 18px 0 #d9efff; }
 .about-badge { position: absolute; right: -30px; bottom: 30px; display: flex; align-items: center; gap: 13px; padding: 16px 21px; border-radius: 12px; background: white; box-shadow: 0 12px 28px rgba(29,67,98,.12); }
 .about-badge strong { color: var(--blue); font: 800 32px var(--font-display); }
 .about-badge small { color: var(--navy); font-size: 10px; font-weight: 700; line-height: 1.5; }
@@ -156,6 +156,16 @@ h1 span, .section-heading h2 span, .about-copy h2 span { color: var(--blue); }
 .about-values { background: white; }
 .benefit-grid-page { grid-template-columns: repeat(3,1fr); row-gap: 38px; }
 .benefit-grid-page .benefit p { max-width: 300px; }
+.benefit-grid-page .benefit { padding: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 13px; background: white; text-align: left; transition: transform .22s ease, box-shadow .22s ease; }
+.benefit-grid-page .benefit:hover { transform: translateY(-4px); box-shadow: 0 14px 32px rgba(25,90,140,.09); }
+.benefit-photo { height: 170px; position: relative; margin: 0; overflow: hidden; background: #eaf4fb; }
+.benefit-photo img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
+.benefit-grid-page .benefit:hover .benefit-photo img { transform: scale(1.04); }
+.benefit-photo figcaption { position: absolute; right: 10px; bottom: 10px; padding: 6px 9px; border-radius: 999px; background: rgba(13,43,69,.78); color: white; font-size: 9px; font-weight: 700; }
+.benefit-copy { padding: 18px 19px 21px; }
+.benefit-grid-page .benefit-copy > span { margin-bottom: 12px; }
+.benefit-grid-page .benefit-copy h3 { font-size: 14px; }
+.benefit-grid-page .benefit-copy p { min-height: 57px; margin-bottom: 0; }
 .contact-page { background: #f5faff; }
 .contact-page-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 60px; align-items: start; }
 .contact-page-copy h2 { margin: 0 0 17px; color: var(--navy); font: 800 clamp(33px,4vw,45px)/1.18 var(--font-display); letter-spacing: -2px; }
@@ -266,6 +276,10 @@ h1 span, .section-heading h2 span, .about-copy h2 span { color: var(--blue); }
   .value-grid article { padding: 20px; }
   .value-grid article > span { margin-bottom: 13px; }
   .benefit-grid-page { grid-template-columns: repeat(2,1fr); }
+  .benefit-photo { height: 135px; }
+  .benefit-copy { padding: 15px; }
+  .benefit-grid-page .benefit-copy h3 { font-size: 12px; }
+  .benefit-grid-page .benefit-copy p { min-height: 76px; font-size: 9px; }
   .contact-page-grid { grid-template-columns: 1fr; gap: 32px; }
   .contact-page-details { grid-template-columns: 1fr; }
   .contact-page-details > div { min-height: auto; padding: 17px; }
