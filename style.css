@@ -24,6 +24,7 @@ img { display: block; max-width: 100%; }
 .site-header { position: sticky; z-index: 10; top: 0; background: rgba(255,255,255,.94); border-bottom: 1px solid rgba(226,237,245,.85); backdrop-filter: blur(14px); }
 .header-inner { height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
 .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--navy); text-decoration: none; flex: 0 0 auto; }
+.brand-logo { display: block; width: 70px; height: 70px; object-fit: contain; }
 .brand-mark { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 12px 12px 12px 4px; background: var(--blue); color: white; font: 800 23px var(--font-display); transform: skew(-5deg); box-shadow: 0 7px 16px rgba(19,134,232,.2); }
 .brand-name { font: 800 16px var(--font-display); letter-spacing: -.6px; }
 .brand-name span { color: var(--blue); }
@@ -78,6 +79,17 @@ h1 span, .section-heading h2 span, .about-copy h2 span { color: var(--blue); }
 .section-heading h2, .about-copy h2 { margin-bottom: 0; font-size: clamp(32px,4vw,45px); font-weight: 800; letter-spacing: -2px; line-height: 1.2; }
 .section-heading > p { max-width: 380px; margin: 0 0 4px; color: var(--muted); font-size: 13px; line-height: 1.8; }
 .service-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 16px; }
+.service-photo-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.photo-service { display: flex; flex-direction: column; min-height: 0; padding: 0; overflow: hidden; }
+.service-photo { height: 190px; position: relative; margin: 0; overflow: hidden; background: #dfeefa; }
+.service-photo img { width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
+.photo-service:hover .service-photo img { transform: scale(1.04); }
+.service-photo figcaption { position: absolute; right: 12px; bottom: 12px; padding: 6px 10px; border: 1px solid rgba(255,255,255,.55); border-radius: 999px; background: rgba(13,43,69,.72); color: white; font-size: 9px; font-weight: 700; backdrop-filter: blur(6px); }
+.photo-service-copy { position: relative; flex: 1; padding: 21px 20px 19px; }
+.photo-service-copy .service-number { top: 24px; right: 20px; }
+.photo-service-copy h3 { padding-right: 28px; }
+.photo-service-copy p { min-height: 56px; }
+.photo-note { margin: -22px 0 18px; color: var(--muted); font-size: 10px; }
 .service-card { position: relative; min-height: 264px; padding: 25px 22px 22px; border: 1px solid var(--line); border-radius: 13px; background: white; transition: transform .22s ease, border-color .22s ease, box-shadow .22s ease; }
 .service-card:hover { transform: translateY(-5px); border-color: #b6def8; box-shadow: 0 15px 35px rgba(25,90,140,.08); }
 .service-number { position: absolute; top: 25px; right: 22px; color: #b1c0ce; font: 700 11px var(--font-display); }
@@ -121,6 +133,7 @@ h1 span, .section-heading h2 span, .about-copy h2 span { color: var(--blue); }
 .site-footer { border-top: 1px solid var(--line); }
 .footer-inner { display: grid; grid-template-columns: 1fr 1fr 1fr; align-items: center; gap: 18px; min-height: 88px; }
 .footer-brand .brand-mark { width: 31px; height: 31px; border-radius: 9px 9px 9px 3px; font-size: 19px; }
+.footer-brand .brand-logo { width: 58px; height: 58px; }
 .footer-brand .brand-name { font-size: 13px; }
 .footer-inner p, .footer-inner small { margin: 0; color: #8293a4; font-size: 10px; }
 .footer-inner p { text-align: center; }
@@ -171,6 +184,7 @@ h1 span, .section-heading h2 span, .about-copy h2 span { color: var(--blue); }
   .stats > p { grid-column: 1/-1; margin: 0; }
   .section-pad { padding-block: 78px; }
   .service-grid { grid-template-columns: repeat(2,1fr); }
+  .service-photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .service-card { min-height: 245px; }
   .about-grid { gap: 54px; }
   .about-visual { min-height: 360px; }
@@ -182,6 +196,7 @@ h1 span, .section-heading h2 span, .about-copy h2 span { color: var(--blue); }
   .container { width: calc(100% - 36px); }
   .header-inner { height: 68px; flex-wrap: wrap; }
   .brand-mark { width: 34px; height: 34px; font-size: 20px; }
+  .brand-logo { width: 58px; height: 58px; }
   .brand-name { font-size: 14px; }
   .primary-nav { order: 3; width: 100%; justify-content: space-between; gap: 9px; padding: 0 0 12px; }
   .primary-nav a { font-size: 10px; }
@@ -214,6 +229,11 @@ h1 span, .section-heading h2 span, .about-copy h2 span { color: var(--blue); }
   .section-heading h2, .about-copy h2 { font-size: 33px; letter-spacing: -1.6px; }
   .section-heading > p { margin-top: 15px; font-size: 11px; }
   .service-grid { gap: 11px; }
+  .service-photo-grid { grid-template-columns: 1fr; gap: 15px; }
+  .service-photo { height: 220px; }
+  .photo-service-copy { padding: 18px 17px; }
+  .photo-service-copy p { min-height: 0; }
+  .photo-note { margin-top: -11px; }
   .service-card { min-height: 253px; padding: 18px 15px; }
   .service-number { top: 18px; right: 14px; font-size: 9px; }
   .service-icon { width: 40px; height: 40px; margin-bottom: 17px; font-size: 22px; }
