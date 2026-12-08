@@ -187,6 +187,9 @@ h1 span, .section-heading h2 span, .about-copy h2 span { color: var(--blue); }
 .home-gallery-card span { position: absolute; z-index: 1; right: 20px; bottom: 17px; left: 20px; color: white; font: 800 20px var(--font-display); }
 .home-links { background: white; }
 
+.whatsapp-float { position: fixed; z-index: 12; right: 24px; bottom: 24px; display: grid; width: 60px; height: 60px; place-items: center; border: 1px solid rgba(255,255,255,.7); border-radius: 50%; background: #20c76a; box-shadow: 0 10px 28px rgba(11,99,57,.28); transition: transform .2s ease, background .2s ease, box-shadow .2s ease; }
+.whatsapp-float:hover { transform: translateY(-3px); background: #18ad59; box-shadow: 0 14px 30px rgba(11,99,57,.34); }
+.whatsapp-float svg { display: block; width: 32px; height: 32px; fill: white; }
 :focus-visible { outline: 3px solid #56b9ff; outline-offset: 4px; }
 @media (max-width: 900px) {
   .container { width: min(100% - 40px, 860px); }
@@ -294,6 +297,8 @@ h1 span, .section-heading h2 span, .about-copy h2 span { color: var(--blue); }
   .home-gallery-grid { grid-template-columns: 1fr; gap: 13px; }
   .home-gallery-card, .home-gallery-card img { min-height: 210px; }
   .home-gallery-card span { font-size: 18px; }
+  .whatsapp-float { right: 16px; bottom: 16px; width: 56px; height: 56px; }
+  .whatsapp-float svg { width: 30px; height: 30px; }
   .contact-page-grid { grid-template-columns: 1fr; gap: 32px; }
   .contact-page-details { grid-template-columns: 1fr; }
   .contact-page-details > div { min-height: auto; padding: 17px; }
